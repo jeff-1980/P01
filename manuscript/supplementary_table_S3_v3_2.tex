@@ -1,0 +1,117 @@
+% Supplementary Tables S3, S4, and S5 (LaTeX source for v3.2 manuscript / SI)
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Complete literature-audit specifications across PDF ($n=177$), Europe PMC XML ($n=64$), and merged ($n=241$) cohorts.} Includes 12-item omission rates with Benjamini--Hochberg FDR flags (\textbf{a}), primary endpoints with 3-pass LLM Fleiss $\kappa$, PABAK, Fisher's exact tests, and eligibility sensitivity excluding 5 borderline/ineligible papers (\textbf{b}), \texttt{I8}-excused L2 sensitivity and 5-group publisher stratification (\textbf{c}), and preregistration SHA-256 hashes.}
+\label{tab:S3}
+\renewcommand{\arraystretch}{1.11}
+\setlength{\tabcolsep}{1.5pt}
+\scriptsize
+\begin{tabular}{@{}p{2.9cm}ccc@{}}
+\toprule
+\multicolumn{4}{@{}l}{\textbf{Panel a. Complete 12-item codebook omission rates ($k/n_{\text{app}}$, \%, 95\% Wilson CIs; $^{*}$BH-FDR $q=0.014$)}} \\
+\textbf{Codebook item} & \textbf{PDF missing} & \textbf{XML missing} & \textbf{Merged missing} \\
+\midrule
+I1: Unit-cell topology & 10/174 (5.7\%, 3.2--10.3) & 2/64 (3.1\%, 0.9--10.7) & \textbf{12/238 (5.0\%, 2.9--8.6)} \\
+I2: Unit-cell size / period & 60/174 (34.5\%, 27.8--41.8) & 18/64 (28.1\%, 18.6--40.1) & \textbf{78/238 (32.8\%, 27.1--39.0)} \\
+I3: Wall/strut thickness $t$ & 62/173 (35.8\%, 29.1--43.2) & 16/64 (25.0\%, 16.0--36.8) & \textbf{78/237 (32.9\%, 27.2--39.1)} \\
+I4: Relative-density rule$^{\dagger}$ & 101/168 (60.1\%, 52.6--67.2) & 36/62 (58.1\%, 45.7--69.5) & \textbf{137/230 (59.6\%, 53.1--65.7)} \\
+I5: Array \& truncation/skins & 49/174 (28.2\%, 22.0--35.3) & 18/64 (28.1\%, 18.6--40.1) & \textbf{67/238 (28.2\%, 22.8--34.2)} \\
+I6: TPMS eq.\ \& sheet/skeletal & 35/44 (79.5\%, 65.5--88.8) & 8/13 (61.5\%, 35.5--82.3) & \textbf{43/57 (75.4\%, 62.9--84.8)} \\
+I7: Material model \& params & 47/139 (33.8\%, 26.5--42.0) & 15/44 (34.1\%, 21.9--48.9) & \textbf{62/183 (33.9\%, 27.4--41.0)} \\
+I8: FE software \& version$^{*}$ & 97/142 (68.3\%, 60.3--75.4) & 18/44 (40.9\%, 27.7--55.6) & \textbf{115/186 (61.8\%, 54.7--68.5)} \\
+I9: Finite-element type & 41/136 (30.1\%, 23.1--38.3) & 17/44 (38.6\%, 25.7--53.4) & \textbf{58/180 (32.2\%, 25.8--39.4)} \\
+I10: Mesh size / count & 50/137 (36.5\%, 28.9--44.8) & 20/44 (45.5\%, 31.7--59.9) & \textbf{70/181 (38.7\%, 31.9--45.9)} \\
+I11: Boundary conditions & 13/141 (9.2\%, 5.5--15.1) & 7/44 (15.9\%, 7.9--29.4) & \textbf{20/185 (10.8\%, 7.1--16.1)} \\
+I12: Loading mode \& rate$^{*}$ & 21/137 (15.3\%, 10.2--22.3) & 17/44 (38.6\%, 25.7--53.4) & \textbf{38/181 (21.0\%, 15.7--27.5)} \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{Panel b. Primary endpoints, 3-pass LLM Fleiss $\kappa$ / PABAK, Fisher's exact tests, \& eligibility sensitivity}} \\
+\textbf{Endpoint} & \textbf{PDF vs.\ XML} & \textbf{Merged (95\% CI)} & \textbf{LLM $\kappa$ / PABAK; Fisher $P$} \\
+\midrule
+L1 (Geometry, excl.\ I4$^{\dagger}$) & 67/177 (37.9\%) vs.\ 33/64 (51.6\%) & \textbf{100/241 (41.5\%, 35.5--47.8)} & 0.852 / 0.856; $P=0.075$ \\
+L2 raw$\to$rem.\ ($n=186$) & 6$\to$8/142 vs.\ 3/44 (6.8\%) & 4.8\%$\to$\textbf{11/186 (5.9\%, 3.3--10.3)} & 0.824 / 0.964; $P=0.444/0.723$ \\
+L2 excusing \texttt{I8} ($n=186$) & 18/142 (12.7\%) vs.\ 5/44 (11.4\%) & \textbf{23/186 (12.4\%, 8.4--17.9)} & Core FE only: 64/186 (34.4\%) \\
+L3 raw$\to$strict ($n=241$) & 12$\to$14/177 vs.\ 2/64 (3.1\%) & 5.8\%$\to$\textbf{16/241 (6.6\%, 4.1--10.5)} & 0.949 / 0.989; $P=0.365/0.249$ \\
+L3 broad (any open repo) & 20/177 (11.3\%) vs.\ 3/64 (4.7\%) & \textbf{23/241 (9.5\%, 6.4--13.9)} & Fisher $P=0.143$ \\
+Excl.\ 5 border.\ ($n=236$)$^{\ddagger}$ & L1: 98/236 (41.5\%) & L2: 4.9\% raw / 5.4\% (+Q015) & L3: 5.9\% raw / 6.4\% (+Q075) \\
+\midrule
+\multicolumn{4}{@{}l}{\textbf{Panel c. Complete 5-group publisher stratification (exact sum $n=241$, $n_{\text{FE}}=186$)}} \\
+\textbf{Publisher group ($n$ / $n_{\text{FE}}$)} & \textbf{L1 pass} & \textbf{L2 raw $\to$ remediated} & \textbf{L3 raw} \\
+\midrule
+Springer Nature / BMC (70 / 60) & 29/70 (41.4\%) & 1/60 (1.7\%) $\to$ 2/60 (3.3\%) & 7/70 (10.0\%) \\
+MDPI (48 / 30) & 29/48 (60.4\%) & 3/30 (10.0\%) $\to$ 3/30 (10.0\%) & 1/48 (2.1\%) \\
+Traditional / Hybrid (31 / 26) & 11/31 (35.5\%) & 3/26 (11.5\%) $\to$ 3/26 (11.5\%) & 3/31 (9.7\%) \\
+Other Gold OA (5 / 3) & 2/5 (40.0\%) & 0/3 (0.0\%) $\to$ 0/3 (0.0\%) & 0/5 (0.0\%) \\
+Other / Unlisted OA (87 / 67) & 29/87 (33.3\%) & 2/67 (3.0\%) $\to$ 3/67 (4.5\%) & 3/87 (3.4\%) \\
+\textbf{Total (241 / 186)} & \textbf{100/241 (41.5\%)} & \textbf{9/186 (4.8\%) $\to$ 11/186 (5.9\%)} & \textbf{14/241 (5.8\%)} \\
+\bottomrule
+\end{tabular}
+\vspace{3pt}
+\raggedright
+\scriptsize{$^{\dagger}$Per frozen \texttt{CODEBOOK\_G2.md}, \texttt{L1} requires unit-cell geometric parameters, absolute scale, and array/envelope (\texttt{I1}--\texttt{I3}, \texttt{I5}, and \texttt{I6} where applicable); relative-density formula (\texttt{I4}) was coded independently and is not an \texttt{L1} prerequisite (explaining why 14 XML and 34 PDF articles passed \texttt{L1} while omitting \texttt{I4}). $^{\ddagger}$Eligibility sensitivity excludes \texttt{Q008} (JOSS software paper), \texttt{Q168} (Japanese-language paper), and 3 PDFs with \texttt{I1=NA} (\texttt{Q010}, \texttt{Q074}, \texttt{Q111}; $n=236$, $n_{\text{FE}}=184$). \textit{Preregistration local SHA-256 manifest (no third-party timestamp; frozen 18--19 Nov 2026):} \texttt{PREREG\_G3.md}: \texttt{e5be152f5241a234c6e6f7871a229307a6f0366d70e18ece7766e88ef1c292ef}; \texttt{CODEBOOK\_G2.md}: \texttt{3783568eb7bdc84c220b62dd078be7b6c6cf4bb45cec8540d90cf120ada4c1bf}; \texttt{CODEBOOK\_G3\_items.md}: \texttt{0b7f934cf69dfb1a72c1752a217d8a56259bc68b3234f5f48743ecd40beb5ae7}; \texttt{selfcheck\_g3.jsonl}: \texttt{e5b257f99a85c7f9f0b7b74a1a86a8de45df0d4d15af8610666b2f9bd6eb978d}.}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Stratified 40-paper single-author blinded human gold-standard validation (20 PDF + 20 XML; 95\% bootstrap CIs, \texttt{seed=42}, $B=2{,}000$), design-weighted (IPW) estimates, naive post-stratified calibrated prevalences, and full-corpus PyMuPDF remediation census ($n=241$).}}
+\label{tab:S4}
+\renewcommand{\arraystretch}{1.14}
+\setlength{\tabcolsep}{0.8pt}
+\scriptsize
+\providecommand{\mci}[2]{\begin{tabular}[c]{@{}c@{}}#1\\[-2pt]{\tiny[#2]}\end{tabular}}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+\textbf{Cohort / EP} & $n$ & \textbf{TP/FP/FN/TN} & \textbf{Acc (\%)} & \textbf{Prec} & \textbf{Rec} & \textbf{F1} & \textbf{Cohen's $\kappa$} & \textbf{PABAK} \\
+\midrule
+\multicolumn{9}{@{}l}{\textbf{Panel a. Unweighted raw LLM vs.\ author gold set (95\% bootstrap CIs)}} \\
+Merged L1 & 40 & 19/1/5/15 & \mci{85.0}{72.5--95.0} & \mci{0.950}{0.833--1.000} & \mci{0.792}{0.609--0.952} & \mci{0.864}{0.727--0.960} & \mci{0.700}{0.450--0.900} & \mci{0.700}{0.450--0.900} \\
+Merged L2 & 29 & 6/0/2/21 & \mci{93.1}{82.1--100.0} & \mci{1.000}{1.000--1.000} & \mci{0.750}{0.375--1.000} & \mci{0.857}{0.545--1.000} & \mci{0.813}{0.472--1.000} & \mci{0.862}{0.643--1.000} \\
+Merged L3 & 40 & 2/0/3/35 & \mci{92.5}{82.5--100.0} & \mci{1.000}{1.000--1.000} & \mci{0.400}{0.000--1.000} & \mci{0.571}{0.000--1.000} & \mci{0.538}{0.000--1.000} & \mci{0.850}{0.650--1.000} \\
+\midrule
+\multicolumn{9}{@{}l}{\textbf{Panel b. Post-remediation LLM vs.\ author gold set (in-sample fix)}} \\
+Merged L1 & 40 & 19/1/5/15 & \mci{85.0}{72.5--95.0} & \mci{0.950}{0.833--1.000} & \mci{0.792}{0.609--0.952} & \mci{0.864}{0.727--0.960} & \mci{0.700}{0.450--0.900} & \mci{0.700}{0.450--0.900} \\
+Merged L2 & 29 & 7/0/1/21 & \mci{96.6}{88.9--100.0} & \mci{1.000}{1.000--1.000} & \mci{0.875}{0.600--1.000} & \mci{0.933}{0.750--1.000} & \mci{0.910}{0.689--1.000} & \mci{0.931}{0.778--1.000} \\
+Merged L3 & 40 & 4/0/1/35 & \mci{97.5}{92.5--100.0} & \mci{1.000}{1.000--1.000} & \mci{0.800}{0.333--1.000} & \mci{0.889}{0.500--1.000} & \mci{0.875}{0.481--1.000} & \mci{0.950}{0.850--1.000} \\
+\midrule
+\multicolumn{9}{@{}l}{\textbf{Panel c. Design-weighted (IPW, $N=241$) \& L2 3-class (0 / 1 / NA) audit}} \\
+IPW Raw (L1/2/3) & 40 & --- & \tiny{78.2/86.6/90.2} & \tiny{.97/1.0/1.0} & \tiny{.66/.27/.53} & \tiny{.79/.42/.70} & \tiny{.58/.37/.64} & \tiny{.56/.73/.80} \\
+IPW Rem.\ (L1/2/3) & 40 & --- & \tiny{78.2/93.3/98.7} & \tiny{.97/1.0/1.0} & \tiny{.66/.63/.94} & \tiny{.79/.78/.97} & \tiny{.58/.74/.96} & \tiny{.56/.87/.97} \\
+Raw L2 (3-cl., unwt.) & 40 & 21/6/11 diag.$^{*}$ & \mci{95.0}{87.5--100.0} & \multicolumn{3}{c}{NA match: 40/40 (100\%, $\kappa_{\text{NA}}=1$)} & \mci{$\kappa_3$: 0.916}{0.775--1.000} & \mci{$\text{PABAK}_3$: 0.925}{0.812--1.000} \\
+Rem.\ L2 (3-cl., unwt.) & 40 & 21/7/11 diag.$^{*}$ & \mci{97.5}{92.5--100.0} & \multicolumn{3}{c}{NA match: 40/40 (100\%, $\kappa_{\text{NA}}=1$)} & \mci{$\kappa_3$: 0.958}{0.863--1.000} & \mci{$\text{PABAK}_3$: 0.962}{0.888--1.000} \\
+\midrule
+\multicolumn{9}{@{}l}{\textbf{Panel d. Raw, naive calibrated ($n=40$), \& corpus census ($n=241$)}} \\
+\textbf{Endpoint} & \multicolumn{2}{c}{\textbf{Raw (95\% CI)}} & \multicolumn{3}{c}{\textbf{Naive cal.\ ($n=40$ / $59$)}} & \multicolumn{3}{c}{\textbf{Corpus census ($n=241$)}} \\
+L1 ($n=241$) & \multicolumn{2}{c}{\tiny{41.5\% (35.5--47.8)}} & \multicolumn{3}{c}{\tiny{60.8\% (47.4--75.4) / 49.4\%}} & \multicolumn{3}{c}{\tiny{Unremediated (41.5--60.8\% band)}} \\
+L2 ($n=186$) & \multicolumn{2}{c}{\tiny{4.8\% (2.6--8.9)}} & \multicolumn{3}{c}{\tiny{18.3\% (4.8--31.7) / 8.9\%}} & \multicolumn{3}{c}{\tiny{\textbf{5.4\% (10/186 det.) / 5.9\% (+Q015)}}} \\
+L3 ($n=241$) & \multicolumn{2}{c}{\tiny{5.8\% (3.5--9.5)}} & \multicolumn{3}{c}{\tiny{20.9\% (5.2--39.1) / 14.4\%}} & \multicolumn{3}{c}{\tiny{\textbf{6.6\% strict (16/241) / 9.5\% broad}}} \\
+\bottomrule
+\end{tabular}
+\vspace{3pt}
+\raggedright
+\scriptsize{$^{*}$Diagonal counts represent $(0,0)/(1,1)/(\text{NA},\text{NA})$ (38/40 raw and 39/40 post-fix 3-class matches; binary simulation applicability matched 40/40). Deterministic preprocessing remediation adds \texttt{Q168} on L2 (yielding 10/186 = 5.4\%; adding borderline interpretation case \texttt{Q015} yields 11/186 = 5.9\%, whereas \texttt{Q015} remains a false negative in Panel b because it was not a preprocessing bug). Exhaustive split-vote checks covered both \texttt{PDF (L1=1, L2=0)} ($N=50$: only \texttt{Q015}, \texttt{Q168} split; hypergeometric $P=0.0049$; 0/12 \texttt{I8}-only PDFs reported versions) and \texttt{XML (L1=1, L2=0)} ($N=15$: only \texttt{X047} split, already rated \texttt{L1=0, L2=0} in \texttt{HG06}). Post-remediation metrics reflect in-sample correction on the same 40 papers scored by a single author (no second human rater).}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Complete inventory of all 11 raw Human-vs-LLM endpoint disagreements across 10 papers in the 40-paper gold-standard audit (109/120 raw matches, 90.8\%; 112/120 post-remediation, 93.3\%).}}
+\label{tab:S5}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\scriptsize
+\begin{tabular}{@{}ccccccc p{6.6cm}@{}}
+\toprule
+\textbf{Blind} & \textbf{Paper} & \textbf{Cohort} & \textbf{Endpoint} & \textbf{Human} & \textbf{LLM} & \textbf{Votes} & \textbf{Forensic audit finding \& remediation status} \\
+\midrule
+HG02 & Q103 & PDF & L1 & 1 & 0 & [0,0,1] & Methods give 12\,mm squares, 1.5\,mm hinges, $10\times 10$ array; hinge in-plane length deferred to SI \\
+HG06 & X047 & XML & L1 & 0 & 1 & [1,1,1] & LLM solved Eqs.~(1)--(3) for strut width $a$ from $\rho, \lambda, L$; human required explicit tabulated value \\
+HG08 & Q008 & PDF & L3 & 1 & 0 & [0,0,0] & \textbf{[Remediated]} JOSS PDF sidebar hyperlinks (\texttt{github.com}, Zenodo) restored by PyMuPDF URI scan \\
+HG12 & X011 & XML & L1 & 1 & 0 & [0,0,0] & Text states $u=5$\,mm, $r=0.8$--$1.5$\,mm, $20^3$\,mm; XML lacked Fig.~1 pore geometry \\
+HG12 & X011 & XML & L3 & 1 & 0 & [0,0,0] & Southampton repository DOI (\texttt{10.5258/}\allowbreak\texttt{SOTON/D2833}) states ``supporting data'' (broad L3 only) \\
+HG21 & X041 & XML & L1 & 1 & 0 & [0,0,0] & Text states $3^3$ cells, $10.4$\,mm, $9.6$\,mm, $d=1$\,mm; XML lacked Fig.~1 strut angles \\
+HG28 & Q168 & PDF & L2 & 1 & 0 & [0,0,1] & \textbf{[Remediated]} Japanese PDF \texttt{pdftotext} mojibake resolved by PyMuPDF extraction \\
+HG29 & Q162 & PDF & L3 & 1 & 0 & [0,0,0] & \textbf{[Remediated]} Blinding \texttt{doi} regex deletion restored Zenodo DOI (\texttt{10.5281/}\allowbreak\texttt{zenodo.17011614}) \\
+HG30 & Q096 & PDF & L1 & 1 & 0 & [0,0,1] & In-plane dimensions and thickness $b$ stated; normal extrusion depth unstated (split vote) \\
+HG36 & Q015 & PDF & L2 & 1 & 0 & [1,0,0] & Quasi-static compression rate and Fig.~4 kinematic BCs present; stroke magnitude unstated in text \\
+HG37 & Q079 & PDF & L1 & 1 & 0 & [0,0,0] & Multi-surface TPMS dimensions given ($20$\,mm, $4$\,mm, $t$); blending rule unstated in text \\
+\bottomrule
+\end{tabular}
+\end{table}

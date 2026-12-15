@@ -1,0 +1,45 @@
+% Supplementary Tables S1 and S2 (LaTeX source for v3.2 manuscript / SI)
+\section*{Supplementary Information: Complete Reproducibility Specifications}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Explicit TPMS level-set equations, domain sign conventions, and density mappings on $[0,2\pi)^3$.} All linear-elastic simulations use isotropic base solid $E_s=1.0$, $\nu_s=0.30$ ($K_0=0.833333$, $G_0=0.384615$), voxel centers $s_i=(i+0.5)2\pi/N$ ($N\in\{64,96,128\}$), and exact 3D periodic 6-connected component percolation checks.}
+\label{tab:S1}
+\renewcommand{\arraystretch}{1.25}
+\footnotesize
+\begin{tabular}{@{}p{2.1cm}p{5.8cm}cp{2.2cm}p{2.2cm}@{}}
+\toprule
+\textbf{Family} & \textbf{Level-set function $\phi(x,y,z)$} & \textbf{Balanced?} & \textbf{Sheet domain} & \textbf{Skeletal domain} \\
+\midrule
+Gyroid (G) & $\sin x\cos y + \sin y\cos z + \sin z\cos x$ & Yes & $|\phi|<t$ & $\phi<t$ \\
+Diamond (D) & $\sin x\sin y\sin z + \sin x\cos y\cos z + \cos x\sin y\cos z + \cos x\cos y\sin z$ & Yes & $|\phi|<t$ & $\phi<t$ \\
+Primitive (P) & $\cos x + \cos y + \cos z$ & Yes & $|\phi|<t$ & $\phi<t$ \\
+Schoen I-WP & $2(\cos x\cos y+\cos y\cos z+\cos z\cos x)-(\cos 2x+\cos 2y+\cos 2z)$ & No & $|\phi|<t$ & $\phi<t$ \\
+Neovius (N) & $3(\cos x+\cos y+\cos z)+4\cos x\cos y\cos z$ & No & $|\phi|<t$ & $\phi<t$ \\
+\bottomrule
+\end{tabular}
+\vspace{4pt}
+\raggedright
+\scriptsize{\textit{Mapping formulas \& sign conventions:} Exact quantile mapping (\texttt{volume\_fraction}) sets $t = Q_\rho(|\phi|)$ (sheet) or $Q_\rho(\phi)$ (skeletal), midpoint-snapped between adjacent discrete values. Co-area linearization (\texttt{thin\_wall}) sets $t = \rho\langle|\nabla\phi|\rangle_{|\phi|<\varepsilon}/(2S_V)$ (sheet) and $t=(\rho-0.5)\langle|\nabla\phi|\rangle_{|\phi|<\varepsilon}/S_V$ (skeletal), with specific surface area $S_V = \langle|\nabla\phi|\mathbf{1}_{|\phi|<\varepsilon}\rangle/(2\varepsilon)$ and $\varepsilon=0.02$. Applying the balanced-surface $(\rho-0.5)$ skeletal linearization to unbalanced geometries (I-WP, Neovius, where $\phi<t$ and $\phi>t$ also define distinct labyrinths) illustrates naive offset-formula misuse rather than an intended co-area law. Six skeletal cells are non-percolating at $64^3$ under exact density matching (Primitive $\rho=0.10, 0.20$; I-WP $\rho=0.10$; Neovius $\rho=0.10, 0.20, 0.30$).}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Complete explicit-dynamic FE specifications for crashworthiness replications (OpenCourant \texttt{latest-20261011}, QEPH \texttt{Ishell=24}, $N=5$ integration points, zero mass scaling, $\mu=0.20$).} Mass densities use consistent mm--g--ms solver units ($10^{-3}\,\text{g/mm}^3 = 1{,}000\,\text{kg/m}^3$). SEA is defined throughout as $\text{EA}/\text{total specimen mass}$ over the explicitly stated crush window.}
+\label{tab:S2}
+\renewcommand{\arraystretch}{1.2}
+\setlength{\tabcolsep}{3.4pt}
+\scriptsize
+\begin{tabular}{@{}p{2.1cm}p{3.1cm}p{3.0cm}p{3.1cm}p{3.2cm}@{}}
+\toprule
+\textbf{Specification} & \textbf{K9} (Song et al.\ 2025) & \textbf{K4} (Li \& Xiao 2024) & \textbf{K2} (Omed\`e \& Grande 2024) & \textbf{B1} (Solak 2026) \\
+\midrule
+\textbf{Geometry \& baseline} & CCT5 ($\theta=5^\circ$) vs.\ equal-mass CST ($129.94$\,g); $L=120$, $D_m=80$, $\lambda=15$, $A=1.25$, $t_0=1.5$\,mm & BSCT (116.90\,g) vs.\ SCT (111.07\,g) \& equal-mass CT (116.90\,g); $r=20$, $R=40$, $A=40$, $B=80$, $t=2.0$\,mm & Reconstructed EC4 cell ($D_o=50$, $H=50$, $t_w=1.0$, $r_c=4.0$, $t_c=2.55$\,mm, $R_c/t_c \approx 1.07\text{--}1.57$ thick-shell caveat, 161.0\,g) vs.\ CT161 \& 30-pt LHS \texttt{rib}/\texttt{dbl} & 7 bio-honeycombs ($H=15$, $t=0.075$\,mm, 1.94--4.51\,g) vs.\ \texttt{ref} (1.64\,g) \& 7 equal-mass thickened \texttt{refEQ} ($1.18\text{--}2.75\times t$) \\
+\textbf{Base material} & Al6063-T5: $\rho=2.7\times10^{-3}\,\text{g/mm}^3$ ($2{,}700\,\text{kg/m}^3$), $E=68.5$\,GPa, $\nu=0.33$ & Al6063-T5: $\rho=2.7\times10^{-3}\,\text{g/mm}^3$ ($2{,}700\,\text{kg/m}^3$), $E=68.5$\,GPa, $\nu=0.33$ & A36 steel: $\rho=7.85\times10^{-3}\,\text{g/mm}^3$ ($7{,}850\,\text{kg/m}^3$), $E=200$\,GPa, $\nu=0.26$ & AA3003-H18: $\rho=2.7\times10^{-3}\,\text{g/mm}^3$ ($2{,}700\,\text{kg/m}^3$), $E=68.95$\,GPa, $\nu=0.33$ \\
+\textbf{Plasticity / failure (\texttt{LAW2})} & Hollomon/Consid\`ere fit ($\sigma_y=179.67$, $\sigma_u=241.8$\,MPa; from source), no rate/failure & Same Al6063-T5 Hollomon/Consid\`ere fit (from source), no rate/failure & Johnson--Cook (source): $A=146.7$, $B=896.9$\,MPa, $n=0.320$, $C=0.033$, $\dot{\varepsilon}_0=1\,\text{s}^{-1}$, no failure & Source \texttt{MAT\_018} fit ($K=220$\,MPa, $n=0.2353$, $\sigma_y=120$\,MPa; inferred lower than handbook H18); $\varepsilon_{\max}=0.3223$ \\
+\textbf{Loading \& window} & Primary: rigid plate $v=2.0$\,m/s ($h=1.3$\,mm), 105\,mm stroke (common 0--78.75\,mm; own $\delta_d=78.75/81.25$\,mm). Sensitivity: $v=10$\,m/s & Base clamped; rigid plate $v=10$\,m/s, 96\,mm stroke; SEA over $0\text{--}\delta_s$ ($\delta_s = 83.8, 96.0, 96.0$\,mm); common EA over 0--83.75\,mm & Base clamped; 200\,kg rigid hammer $V_0=10$\,m/s, SEA over 0--20\,mm / 161\,g; shared tangent nodes & Base clamped; rigid plate $v=10$\,m/s, SEA over 0--12\,mm ($80\% H$, no $\delta_d$ truncation, matching source) / total mass \\
+\textbf{Contact (\texttt{TYPE7})} & Primary ($v=2.0$ \& $10$\,m/s): \texttt{Igap=3}. Mesh sensitivity ($v=10$\,m/s): \texttt{Igap=0} ($g=1.5$\,mm) & Primary: \texttt{Igap=3}; sensitivity: \texttt{Igap=0} ($g=t=2.0$\,mm) & \texttt{/RWALL/PLANE} + \texttt{Igap=3} self-contact & \texttt{Igap=3}, \texttt{Inacti=1} (plate-wall \& self-contact) \\
+\textbf{Mesh $h$ ($h/t$)} & $1.3$\,mm primary ($0.87$); $2.0, 1.3, 1.0$\,mm sensitivity ($0.67\text{--}1.33$) & $1.3$\,mm primary ($0.65$), $2.0$\,mm coarse ($1.0$) & $0.5$\,mm primary; $1.0$\,mm 30-pt LHS screen & $0.75$\,mm ($h/t=10$, all 15); $0.50$\,mm ($h/t=6.67$, 4 key pairs); $0.60$\,mm (\texttt{wavy}); coarse-mesh caveat \\
+\bottomrule
+\end{tabular}
+\end{table}
