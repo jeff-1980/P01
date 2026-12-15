@@ -1,0 +1,10 @@
+﻿paper_id,cohort,journal,L3_raw_llm,L3_strict_cad_fe_code,L3_broad_any_repo,cause,evidence
+Q008,PDF,The Journal of Open Source Software,0,1,1,pdftotext_sidebar_omission,p.1 sidebar GitHub github.com/hortulanusT/dynLattice & Zenodo 22310033 (software/code repo)
+Q075,PDF,Modelling,0,1,1,doi_regex_stripped,Data Availability: Selected FE models (0.25 mm & 40-voxel unit cells) at https://doi.org/10.5281/zenodo.20560657
+Q010,PDF,ACTA IMEKO,0,0,1,doi_regex_stripped,Representative experimental data at Zenodo DOI: 10.5281/zenodo.21870671 (experimental data only)
+Q039,PDF,Journal of Materials Engineering and Performance,0,0,1,doi_regex_stripped,Data generated deposited in Zenodo https://doi.org/10.5281/zenodo.13853988 (no explicit CAD/FE label)
+Q043,PDF,Additive Manufacturing,0,0,1,doi_regex_stripped,Raw/processed data required to reproduce findings at Zenodo https://doi.org/10.5281/zenodo.13747315
+Q133,PDF,Manufacturing Technology,0,0,1,doi_regex_stripped,Data accessible through Zenodo https://doi.org/10.5281/zenodo.17898548 (no explicit CAD/FE label)
+Q162,PDF,Polymers,0,0,1,doi_regex_stripped,Data supporting findings published in Zenodo https://doi.org/10.5281/zenodo.17011614 (in human_gold_40 HG29)
+Q172,PDF,npj Computational Materials,0,0,1,doi_regex_stripped,Plot numerical data at github.com/jackyrli/Auxetic-Isotropy-Data; PyAnsys/Python code on request only
+X011,XML,Proc. IMechE Part H,0,0,1,codebook_strict_vs_broad_boundary,All supporting data at Southampton repo https://doi.org/10.5258/SOTON/D2833 (in human_gold_40 HG12)

@@ -1,0 +1,41 @@
+﻿blind_no,paper_id,cohort,year,journal,publisher,openalex_id,L1_llm,L2_llm,L3_llm
+HG01,X010,XML,2021,Science Advances,American Association for the Advancement of Science,W3131102332,0,0,0
+HG02,Q103,PDF,2024,Nature Communications,Nature Portfolio,W4390639280,0,0,1
+HG03,X031,XML,2021,Materials,Multidisciplinary Digital Publishing Institute,W3179058506,1,NA,0
+HG04,Q060,PDF,2020,Journal of Laser Micro/Nanoengineering,,W4240898834,1,NA,0
+HG05,Q157,PDF,2024,Mechanical Engineering Journal,Japan Society Mechanical Engineers,W4403289592,0,0,0
+HG06,X047,XML,2024,Materials,Multidisciplinary Digital Publishing Institute,W4405781728,1,0,0
+HG07,Q018,PDF,2025,International Journal of 3D Printing Technologies and Digital Industry,,W4409984406,0,0,0
+HG08,Q008,PDF,2026,The Journal of Open Source Software,Open Journals,W7208729098,0,NA,0
+HG09,X040,XML,2025,Biomimetics,Multidisciplinary Digital Publishing Institute,W4412653399,1,0,0
+HG10,Q136,PDF,2023,Journal of Bionic Engineering,Elsevier BV,W4327745261,1,1,0
+HG11,X049,XML,2021,Materials,Multidisciplinary Digital Publishing Institute,W3202889718,0,0,0
+HG12,X011,XML,2024,Proceedings of the Institution of Mechanical Engineers Part H Journal of Engineering in Medicine,SAGE Publishing,W4391280196,0,0,0
+HG13,X030,XML,2024,Scientific Reports,Nature Portfolio,W4397292745,1,1,0
+HG14,Q030,PDF,2026,Results in Engineering,Elsevier BV,W7118071412,1,1,0
+HG15,Q027,PDF,2021,Transactions on Additive Manufacturing Meets Medicine,,W3207555916,0,NA,0
+HG16,Q062,PDF,2026,International Core Journal of Engineering,,W7221139757,1,0,0
+HG17,X042,XML,2025,Polymers,Multidisciplinary Digital Publishing Institute,W4408810091,1,0,0
+HG18,X007,XML,2020,Science Advances,American Association for the Advancement of Science,W3035988788,0,0,0
+HG19,X004,XML,2021,Materials,Multidisciplinary Digital Publishing Institute,W3136033930,1,NA,0
+HG20,X063,XML,2024,Materials,Multidisciplinary Digital Publishing Institute,W4399493962,0,NA,0
+HG21,X041,XML,2024,Materials,Multidisciplinary Digital Publishing Institute,W4401030333,0,0,0
+HG22,X021,XML,2021,Materials,Multidisciplinary Digital Publishing Institute,W3155826666,0,0,0
+HG23,Q083,PDF,2025,The International Journal of Advanced Manufacturing Technology,Springer Science+Business Media,W4415467356,0,NA,0
+HG24,X019,XML,2023,Micromachines,Multidisciplinary Digital Publishing Institute,W4389217842,1,0,0
+HG25,Q057,PDF,2023,Materials,Multidisciplinary Digital Publishing Institute,W4313433190,1,NA,0
+HG26,X061,XML,2022,Materials,Multidisciplinary Digital Publishing Institute,W4220858640,1,1,0
+HG27,X016,XML,2023,Micromachines,Multidisciplinary Digital Publishing Institute,W4387616439,0,NA,0
+HG28,Q168,PDF,2026,Transactions of the JSME (in Japanese),Japan Society Mechanical Engineers,W7148321823,1,0,0
+HG29,Q162,PDF,2025,Polymers,Multidisciplinary Digital Publishing Institute,W4415259883,0,0,0
+HG30,Q096,PDF,2023,Journal of Vibroengineering,JVE International,W4388102623,0,0,0
+HG31,X035,XML,2022,Materials,Multidisciplinary Digital Publishing Institute,W4281483392,1,0,0
+HG32,X044,XML,2025,Materials,Multidisciplinary Digital Publishing Institute,W4412930146,0,0,0
+HG33,Q080,PDF,2022,Journal of Polytechnic,,W4283588626,1,1,0
+HG34,Q156,PDF,2025,Physical Review Research,American Physical Society,W4406171282,0,NA,0
+HG35,X005,XML,2022,Bioengineering,Multidisciplinary Digital Publishing Institute,W4297150320,1,1,0
+HG36,Q015,PDF,2026,Progress in Additive Manufacturing,Springer Science+Business Media,W7165130588,1,0,0
+HG37,Q079,PDF,2025,Proceedings of the Estonian Academy of Sciences,Estonian Academy Publishers,W4410448211,0,0,0
+HG38,Q108,PDF,2024,Progress in Additive Manufacturing,Springer Science+Business Media,W4403033954,1,0,1
+HG39,Q001,PDF,2025,Journal of Southwest Jiaotong University,Science Press,W4408929616,1,NA,0
+HG40,X043,XML,2020,Materials,Multidisciplinary Digital Publishing Institute,W3037429946,0,0,0

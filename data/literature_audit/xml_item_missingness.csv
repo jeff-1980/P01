@@ -1,0 +1,13 @@
+﻿item,applicable,present,absent,only_SI,not_applicable,missing_rate
+I6_tpms_convention,13,5,8,0,51,0.615
+I4_reldens_def,62,26,36,0,2,0.581
+I10_mesh_size,44,24,19,1,20,0.455
+I8_software_version,44,26,18,0,20,0.409
+I9_element_type,44,27,15,2,20,0.386
+I12_loading,44,27,17,0,20,0.386
+I7_material_model,44,29,11,4,20,0.341
+I2_cell_size,64,46,17,1,0,0.281
+I5_cells_boundary,64,46,17,1,0,0.281
+I3_thickness,64,48,16,0,0,0.25
+I11_boundary_cond,44,37,6,1,20,0.159
+I1_cell_type,64,62,2,0,0,0.031

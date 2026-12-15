@@ -1,0 +1,51 @@
+﻿paper_id,journal,llm_L2_votes,is_split_vote,n_missing_fe_items,missing_items,pymupdf_version_hits_if_I8_only,remediated_L2
+Q002,The International Journal of Advanced Manufacturing Technology,"[0, 0, 0]",0,1,I7_material_model,0,0
+Q004,Hittite Journal of Science & Engineering,"[0, 0, 0]",0,1,I8_software_version,0,0
+Q006,Meccanica,"[0, 0, 0]",0,2,I7_material_model;I8_software_version,0,0
+Q013,Nature Communications,"[0, 0, 0]",0,2,I8_software_version;I12_loading,0,0
+Q015,Progress in Additive Manufacturing,"[1, 0, 0]",1,1,I12_loading,0,1
+Q016,Scientific Reports,"[0, 0, 0]",0,2,I8_software_version;I9_element_type,0,0
+Q021,Nature Communications,"[0, 0, 0]",0,1,I8_software_version,0,0
+Q025,Facta Universitatis Series Mechanical Engineering,"[0, 0, 0]",0,4,I7_material_model;I8_software_version;I9_element_type;I10_mesh_size,0,0
+Q033,Communications Materials,"[0, 0, 0]",0,4,I7_material_model;I8_software_version;I9_element_type;I10_mesh_size,0,0
+Q038,npj Metamaterials,"[0, 0, 0]",0,1,I8_software_version,0,0
+Q039,Journal of Materials Engineering and Performance,"[0, 0, 0]",0,1,I10_mesh_size,0,0
+Q041,Communications Materials,"[0, 0, 0]",0,3,I8_software_version;I9_element_type;I10_mesh_size,0,0
+Q043,Additive manufacturing,"[0, 0, 0]",0,1,I8_software_version,0,0
+Q050,Smart Materials and Structures,"[0, 0, 0]",0,1,I8_software_version,0,0
+Q052,Scientific Reports,"[0, 0, 0]",0,6,I7_material_model;I8_software_version;I9_element_type;I10_mesh_size;I11_boundary_cond;I12_loading,0,0
+Q054,Frattura ed Integrità Strutturale,"[0, 0, 0]",0,2,I8_software_version;I10_mesh_size,0,0
+Q062,International Core Journal of Engineering,"[0, 0, 0]",0,3,I8_software_version;I10_mesh_size;I12_loading,0,0
+Q066,The Journal of Engineering and Exact Sciences,"[0, 0, 0]",0,3,I8_software_version;I9_element_type;I10_mesh_size,0,0
+Q069,npj Metamaterials,"[0, 0, 0]",0,1,I8_software_version,0,0
+Q071,Progress in Additive Manufacturing,"[0, 0, 0]",0,1,I7_material_model,0,0
+Q073,Scientific Reports,"[0, 0, 0]",0,1,I8_software_version,0,0
+Q075,Modelling—International Open Access Journal of Modelling in Engineering Science,"[0, 0, 0]",0,2,I8_software_version;I12_loading,0,0
+Q076,Studia Universitatis Babeș-Bolyai Engineering,"[0, 0, 0]",0,3,I7_material_model;I9_element_type;I12_loading,0,0
+Q077,Kovove Materialy-Metallic Materials,"[0, 0, 0]",0,3,I7_material_model;I8_software_version;I10_mesh_size,0,0
+Q081,Transactions of the JSME (in Japanese),"[0, 0, 0]",0,2,I9_element_type;I10_mesh_size,0,0
+Q085,Materials Today Advances,"[0, 0, 0]",0,1,I10_mesh_size,0,0
+Q088,Scientific Reports,"[0, 0, 0]",0,3,I7_material_model;I10_mesh_size;I12_loading,0,0
+Q091,SAE International Journal of Aerospace,"[0, 0, 0]",0,4,I8_software_version;I10_mesh_size;I11_boundary_cond;I12_loading,0,0
+Q098,ESAFORM 2021,"[0, 0, 0]",0,3,I7_material_model;I8_software_version;I12_loading,0,0
+Q099,Computational Mechanics,"[0, 0, 0]",0,1,I8_software_version,0,0
+Q100,声学学报(英文版),"[0, 0, 0]",0,3,I8_software_version;I9_element_type;I10_mesh_size,0,0
+Q106,Scientia Sinica Technologica,"[0, 0, 0]",0,2,I7_material_model;I8_software_version,0,0
+Q108,Progress in Additive Manufacturing,"[0, 0, 0]",0,2,I7_material_model;I10_mesh_size,0,0
+Q109,Progress in Additive Manufacturing,"[0, 0, 0]",0,2,I8_software_version;I10_mesh_size,0,0
+Q116,International Journal of Mechanics and Materials in Design,"[0, 0, 0]",0,3,I7_material_model;I8_software_version;I9_element_type,0,0
+Q119,Composites Communications,"[0, 0, 0]",0,3,I7_material_model;I8_software_version;I12_loading,0,0
+Q121,Challenge Journal of Structural Mechanics,"[0, 0, 0]",0,1,I8_software_version,0,0
+Q125,Journal of materials research/Pratt's guide to venture capital sources,"[0, 0, 0]",0,2,I8_software_version;I12_loading,0,0
+Q126,Scientific Reports,"[0, 0, 0]",0,1,I8_software_version,0,0
+Q127,International Journal of Fatigue,"[0, 0, 0]",0,3,I7_material_model;I8_software_version;I9_element_type,0,0
+Q143,Scientific Journal of Mechanical Engineering Kinematika,"[0, 0, 0]",0,5,I8_software_version;I9_element_type;I10_mesh_size;I11_boundary_cond;I12_loading,0,0
+Q144,The International Journal of Advanced Manufacturing Technology,"[0, 0, 0]",0,1,I7_material_model,0,0
+Q150,Scientific Reports,"[0, 0, 0]",0,1,I8_software_version,0,0
+Q151,Acta Materialia Transylvanica,"[0, 0, 0]",0,4,I7_material_model;I8_software_version;I9_element_type;I10_mesh_size,0,0
+Q152,Frontiers in Materials,"[0, 0, 0]",0,2,I7_material_model;I8_software_version,0,0
+Q165,Frontiers in Materials,"[0, 0, 0]",0,3,I8_software_version;I9_element_type;I10_mesh_size,0,0
+Q166,Journal of Mechanical Engineering,"[0, 0, 0]",0,4,I7_material_model;I8_software_version;I9_element_type;I10_mesh_size,0,0
+Q167,Düzce Üniversitesi Teknik Bilimler Dergisi,"[0, 0, 0]",0,1,I8_software_version,0,0
+Q168,Transactions of the JSME (in Japanese),"[0, 0, 1]",1,1,I10_mesh_size,0,1
+Q177,Scientific Reports,"[0, 0, 0]",0,2,I8_software_version;I9_element_type,0,0
